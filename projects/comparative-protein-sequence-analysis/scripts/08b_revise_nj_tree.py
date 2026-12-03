@@ -722,19 +722,20 @@ Per-replicate classifications: `{REPLICATES_OUT.as_posix()}`
   absolute cut-offs; here the split is recovered in most, but far from all,
   replicates, and the result should be described as moderately supported and
   exploratory.
-- **Gene tree vs species tree:** once zebrafish is assumed as the root, the
-  topology ((primates, mouse), chicken), zebrafish is *consistent with*
-  accepted vertebrate relationships. Five sequences with 19 variable columns
-  cannot independently establish species relationships, and the data alone
-  support only the unrooted split above.
-- **Primate branch:** the primate branch length (≈{primary_edges[hc[0]]:.3f}
-  substitutions per site × {length} sites ≈ {primary_edges[hc[0]] * length:.1f},
-  i.e. approximately eight substitutions' worth of branch length under the
-  fitted Poisson model) is *consistent with* the reported faster evolution of
-  primate cytochrome c. Branch lengths are model-based estimates of
-  evolutionary distance, not direct counts of observed amino-acid differences.
-  These data cannot establish rate acceleration: no relative-rate test was
-  performed, and the Poisson model assumes equal rates across sites.
+- **Gene tree vs species tree:** When the unrooted NJ tree is displayed with
+  zebrafish as an externally selected outgroup, the resulting arrangement places
+  the human–chimpanzee pair with mouse, followed by chicken. This arrangement is
+  broadly consistent with accepted vertebrate relationships, but the rooting is
+  informed by external knowledge rather than inferred from these sequence data.
+  Five sequences with only 19 variable alignment positions cannot independently
+  establish species relationships; the data directly support only the unrooted
+  splits reported above.
+- **Primate-associated split:** The unrooted tree contains an edge separating
+  the human–chimpanzee pair from the other three taxa, with a branch length of
+  approximately {primary_edges[hc[0]]:.3f} substitutions per site. This is a model-based distance
+  estimate for that edge. It cannot be interpreted as evidence of accelerated
+  primate evolution because branch length reflects both evolutionary rate and
+  time, and no relative-rate test or time calibration was performed.
 - **Bootstrap scope:** bootstrap measures stability under column resampling,
   not the probability that a split is correct; it assumes independent sites
   and does not detect model misspecification. NJ ties are broken by taxon
