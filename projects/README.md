@@ -2,9 +2,9 @@
 
 This section contains the practical bioinformatics projects in this portfolio. Each project has its own folder and README, which set out the research question, data sources, methods, results and limitations, together with the scripts, tables and figures needed to check the work.
 
-The projects are educational analyses carried out to develop research skills. Where a project uses public data, the original experiments and data generation were performed by the original study's authors, and the project documents a reanalysis of their published data.
+The projects are educational analyses carried out to develop research skills. They use publicly available datasets and database records: the original experiments and data generation were performed by others (the original study's authors or the database submitters), and each project documents a new analysis of those data.
 
-## Featured project
+## Featured projects
 
 ### RNA-seq analysis of 5-OXO-ETE and Calcitriol treatment effects in human stem cell models (GSE213410)
 
@@ -55,6 +55,52 @@ The two comparisons use different cell models, treatments and controls, so they 
 - [Reproducibility and evidence map](rnaseq-gse213410-case-study/README.md#9-reproducibility-and-evidence-map)
 - [Visual results](rnaseq-gse213410-case-study/README.md#10-visual-results)
 
+### Comparative sequence analysis of cytochrome c across selected vertebrate species: sequence conservation and evolutionary relationships
+
+**[Read the full case study](comparative-protein-sequence-analysis/README.md)**
+
+An independent computational case study using public NCBI RefSeq protein records, examining how conserved cytochrome c is across five vertebrate species and what relationships a distance-based gene tree of this protein suggests.
+
+| Field | Details |
+|---|---|
+| **Project type** | Independent computational research case study using public NCBI RefSeq protein records |
+| **Data** | Five selected NCBI RefSeq protein records (NP_061820.1, NP_001065289.1, NP_031834.1, NP_001072946.1, NP_001002068.1), retrieved 30 November 2026; their RefSeq review status varies by record (reviewed, validated or provisional), as documented in the case study |
+| **Species** | Human, chimpanzee, mouse, chicken and zebrafish |
+| **Main tools** | Python (Biopython, NumPy, pandas, Matplotlib); Clustal Omega 1.2.2; Git |
+| **Methods** | Multiple sequence alignment; per-position conservation; pairwise identity; Poisson-corrected Neighbor-Joining tree with 1,000 bootstrap replicates |
+| **Status** | Analysis complete (exploratory) |
+
+**Research question.** How conserved is cytochrome c across five selected vertebrates, and what relationships does a distance-based gene tree of this protein suggest?
+
+**Observations.**
+
+- 86 of 105 alignment positions (81.9%) are fully conserved; 19 are variable, of which 10 are parsimony-informative.
+- All 15 previously described key residues of cytochrome c (Zaidi et al., 2014) are conserved in the five sequences.
+- The human and chimpanzee sequences are identical.
+- The unrooted Neighbor-Joining tree separates human, chimpanzee and mouse from chicken and zebrafish, with moderate bootstrap support (72.4%).
+
+**Interpretation and limits.**
+
+- This is an exploratory gene-level analysis of five selected sequences with 19 variable alignment positions, not a definitive species phylogeny.
+- The 100% bootstrap grouping of human and chimpanzee follows from their identical sequences and is not independent evolutionary evidence.
+- Rooting the tree on zebrafish is a display choice informed by external knowledge, not a result inferred from these data.
+- The analysis does not test or establish differences in evolutionary rates.
+- Zebrafish *cycsb* was selected after a documented orthology investigation; disagreement among database resources is recorded as a limitation.
+
+**Methodological emphasis.**
+
+- **Curation and provenance.** Eight candidate records were audited (annotation, RefSeq status and sequence checksums) before one record per species was selected; accession versions and the retrieval date are recorded.
+- **Reproducibility.** Scripts for the analysis steps, archived GenBank input records, the exact Clustal Omega alignment command (verified to reproduce the alignment byte-for-byte), and pinned software versions are included.
+- **Transparency.** A display error in the original tree figure was identified, corrected and documented; the original figure is retained as an audit trail, alongside a bootstrap sensitivity audit.
+
+**Where to start.**
+
+- [Key findings](comparative-protein-sequence-analysis/README.md#13-key-findings)
+- [Limitations and caveats](comparative-protein-sequence-analysis/README.md#15-limitations-and-caveats)
+- [Correction and audit history](comparative-protein-sequence-analysis/README.md#correction-and-audit-history)
+- [Reproducibility](comparative-protein-sequence-analysis/README.md#16-reproducibility)
+- [Final tree figure](comparative-protein-sequence-analysis/results/figures/cytochrome_c_nj_tree_revised.png)
+
 ## Where to Find the Analysis and Results
 
 The RNA-seq case study keeps its documentation, code and outputs in four places:
@@ -68,10 +114,13 @@ The RNA-seq case study keeps its documentation, code and outputs in four places:
 
 The case study's [evidence map](rnaseq-gse213410-case-study/README.md#9-reproducibility-and-evidence-map) links each phase to its script, report, key tables and validation output.
 
-## Future projects
+The cytochrome c case study is self-contained: its documentation, scripts, data, results and phylogenetic analysis report are all in [`projects/comparative-protein-sequence-analysis/`](comparative-protein-sequence-analysis/).
 
-Further bioinformatics projects will be added to this section as they are completed. Each will follow the same structure: a dedicated folder with a README describing the research question, data sources, methods, results and limitations, and the code and outputs needed to reproduce the analysis.
+## Project index
+
+Each project follows the same structure: a dedicated folder with a README describing the research question, data sources, methods, results and limitations, and the code and outputs needed to reproduce the analysis. Further bioinformatics projects will be added as they are completed.
 
 | Project | Focus | Status |
 |---|---|---|
 | [GSE213410 RNA-seq case study](rnaseq-gse213410-case-study/README.md) | Bulk RNA-seq reanalysis: differential expression, functional enrichment and gene annotation | Complete (eight phases; final scientific review 2026-11-27) |
+| [Cytochrome c comparative sequence analysis](comparative-protein-sequence-analysis/README.md) | Protein sequence analysis: record curation, multiple sequence alignment, conservation, pairwise identity and an exploratory Neighbor-Joining gene tree | Analysis complete (exploratory) |
