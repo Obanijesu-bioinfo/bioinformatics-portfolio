@@ -86,19 +86,47 @@ The project uses transcript-level count estimates supplied with the GEO dataset.
 - **[Projects index](projects/README.md):** a summary of the case study and its analytical stages.
 - **[Case-study figures](projects/rnaseq-gse213410-case-study/figures/):** quality control, differential expression, sensitivity and enrichment figures.
 
+### Cytochrome c Sequence Conservation Across Five Vertebrates
+
+**Project type:** Independent computational research case study using public NCBI RefSeq protein records<br>
+**Species:** Human, chimpanzee, mouse, chicken and zebrafish<br>
+**Status:** Analysis complete (exploratory)
+
+This project compares the mitochondrial protein cytochrome c across five vertebrate species to examine sequence conservation and the relationships suggested by a distance-based gene tree. No sequences were generated experimentally; the analysis uses five selected, publicly available NCBI RefSeq protein records.
+
+The workflow covers:
+
+- candidate retrieval from NCBI and record auditing (annotation, RefSeq status and sequence checksums);
+- selection of one RefSeq protein per species, including a documented orthology investigation for zebrafish;
+- multiple sequence alignment with Clustal Omega 1.2.2;
+- per-position conservation and pairwise identity analysis;
+- a Poisson-corrected Neighbor-Joining gene tree with 1,000 bootstrap replicates;
+- validation, correction history and reproducibility documentation.
+
+**Tools:** Python, Biopython, NumPy, pandas, Matplotlib, Clustal Omega and Git.
+
+**Observations.** 86 of 105 alignment positions (81.9%) are fully conserved across the five sequences; 19 positions are variable, of which 10 are parsimony-informative. All 15 previously described key residues of cytochrome c are conserved, and the human and chimpanzee sequences are identical. The unrooted Neighbor-Joining tree separates human, chimpanzee and mouse from chicken and zebrafish, with moderate bootstrap support (72.4%).
+
+**Interpretation and limits.** This is an exploratory gene-level analysis of five selected sequences, not a definitive species phylogeny. The 100% bootstrap grouping of human and chimpanzee follows from their identical sequences and is not independent evidence. The analysis does not test or establish differences in evolutionary rates. Zebrafish *cycsb* was selected after a documented orthology investigation, and disagreement among database resources is recorded as a limitation.
+
+- **[Full case study](projects/comparative-protein-sequence-analysis/README.md):** research question, data provenance, methods, results, limitations and reproducibility instructions.
+- **[Final Neighbor-Joining tree](projects/comparative-protein-sequence-analysis/results/figures/cytochrome_c_nj_tree_revised.png):** zebrafish-rooted display of the unrooted gene tree with bootstrap support.
+- **[Phylogenetic analysis report](projects/comparative-protein-sequence-analysis/reports/phase8_nj_tree_report.md):** validation checks, bootstrap audit and correction history.
+
 ## Technical Skills
 
 Experience varies by area. Some skills come from practical training, some from computational project work in this portfolio, and some from undergraduate laboratory research. The table identifies the main source of experience for each area; practical proficiency varies by tool and workflow.
 
 | Area | Tools and methods | Main source of experience |
 |---|---|---|
-| Biological databases | NCBI, Ensembl, UniProtKB | Practical training (NCBI); RNA-seq case study (Ensembl, UniProtKB) |
-| Sequence analysis | BLAST, FASTA, sequence alignment | Practical training |
+| Biological databases | NCBI, Ensembl, UniProtKB | Practical training (NCBI); RNA-seq case study (Ensembl, UniProtKB); cytochrome c case study (NCBI RefSeq and Gene, Ensembl) |
+| Sequence analysis | BLAST, FASTA, multiple sequence alignment (Clustal Omega) | Practical training; cytochrome c case study |
+| Phylogenetic analysis | Distance-based Neighbor-Joining, bootstrap resampling (Biopython) | Practical training; cytochrome c case study |
 | Bioinformatics software | Geneious, VMD | Practical training |
-| Programming and data analysis | R, Python | Practical training (introductory R); RNA-seq case study |
+| Programming and data analysis | R, Python | Practical training (introductory R); RNA-seq case study; cytochrome c case study |
 | RNA-seq analysis | DESeq2 | RNA-seq case study |
 | Functional enrichment | clusterProfiler, ReactomePA, fgsea | RNA-seq case study |
-| Data handling and visualisation | pandas, Matplotlib | RNA-seq case study |
+| Data handling and visualisation | pandas, NumPy, Matplotlib | RNA-seq case study; cytochrome c case study |
 | Version control | Git, GitHub | This portfolio |
 | Experimental biochemistry | Spectrophotometry; protein denaturation and proteinase inhibition assays | Undergraduate research |
 
