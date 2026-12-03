@@ -1,0 +1,82 @@
+LOCUS       NP_001065289             105 aa            linear   PRI 03-APR-2025
+DEFINITION  cytochrome c [Pan troglodytes].
+ACCESSION   NP_001065289
+VERSION     NP_001065289.1
+KEYWORDS    RefSeq.
+SOURCE      Pan troglodytes (chimpanzee)
+  ORGANISM  Pan troglodytes
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Pan.
+DBSOURCE    REFSEQ: accession NM_001071821.1
+REFERENCE   1  (residues 1 to 105)
+  AUTHORS   Wildman,D.E., Uddin,M., Liu,G., Grossman,L.I. and Goodman,M.
+  TITLE     Implications of natural selection in shaping 99.4% nonsynonymous DNA
+            identity between humans and chimpanzees: enlarging genus Homo
+  JOURNAL   Proc Natl Acad Sci U S A 100 (12), 7181-7188 (2003)
+   PUBMED   12766228
+REFERENCE   2  (residues 1 to 105)
+  AUTHORS   Margoliash,E. and Fitch,W.M.
+  TITLE     Evolutionary variability of cytochrome c primary structures
+  JOURNAL   Ann N Y Acad Sci 151 (1), 359-381 (1968)
+   PUBMED   4975694
+COMMENT     ##Evidence-Data-START##
+            CDS exon combination               :: CB297884.1 [ECO:0000331]
+            RNAseq introns :: single sample supports all introns SAMN03282312,
+            SAMN03282313 [ECO:0000348]
+            ##Evidence-Data-END##
+            ##RefSeq-Attributes-START##
+            gene product(s) localized to mito. :: inferred from homology
+            ##RefSeq-Attributes-END##
+            PROVISIONAL REFSEQ: This record has not yet been subject to final
+            NCBI review. The reference sequence was derived from AY268594.1.
+            On Oct 9, 2006 this sequence version replaced XP_001160382.1.
+FEATURES             Location/Qualifiers
+     source          1..105
+                     /organism="Pan troglodytes"
+                     /db_xref="taxon:9598"
+                     /chromosome="6"
+                     /map="6"
+     Protein         1..105
+                     /product="cytochrome c"
+                     /note="somatic cytochrome c"
+                     /calculated_mol_wt="11618"
+     Region          2..100
+                     /region_name="Cyc7"
+                     /note="Cytochrome c2 [Energy production and conversion];
+                     COG3474"
+                     /db_xref="CDD:442697"
+     Site            2
+                     /site_type="acetylation"
+                     /note="N-acetylglycine.
+                     /evidence=ECO:0000250|UniProtKB:P62894; propagated from
+                     UniProtKB/Swiss-Prot (P99998.2)"
+     Site            49
+                     /site_type="phosphorylation"
+                     /note="Phosphotyrosine.
+                     /evidence=ECO:0000250|UniProtKB:P62894; propagated from
+                     UniProtKB/Swiss-Prot (P99998.2)"
+     Site            73
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine, alternate.
+                     /evidence=ECO:0000250|UniProtKB:P62897; propagated from
+                     UniProtKB/Swiss-Prot (P99998.2)"
+     Site            98
+                     /site_type="phosphorylation"
+                     /note="Phosphotyrosine.
+                     /evidence=ECO:0000250|UniProtKB:P62894; propagated from
+                     UniProtKB/Swiss-Prot (P99998.2)"
+     Site            100
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000250|UniProtKB:P62897; propagated from
+                     UniProtKB/Swiss-Prot (P99998.2)"
+     CDS             1..105
+                     /gene="CYCS"
+                     /coded_by="NM_001071821.1:1..318"
+                     /db_xref="GeneID:744779"
+                     /db_xref="VGNC:VGNC:14767"
+ORIGIN
+        1 mgdvekgkki fimkcsqcht vekggkhktg pnlhglfgrk tgqapgysyt aanknkgiiw
+       61 gedtlmeyle npkkyipgtk mifvgikkke eradliaylk katne
+//

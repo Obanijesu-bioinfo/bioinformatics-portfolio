@@ -1,0 +1,9 @@
+label,requested_accession,returned_accession,description,organism,length_aa,fasta_file,genbank_file
+human,NP_061820.1,NP_061820.1,cytochrome c [Homo sapiens],Homo sapiens,105,data\raw\candidate_records\fasta\human.fasta,data\raw\candidate_records\genbank\human.gb
+chimpanzee_refseq,NP_001065289.1,NP_001065289.1,cytochrome c [Pan troglodytes],Pan troglodytes,105,data\raw\candidate_records\fasta\chimpanzee_refseq.fasta,data\raw\candidate_records\genbank\chimpanzee_refseq.gb
+chimpanzee_predicted,XP_009429932.1,XP_009429932.1,cytochrome c [Pan troglodytes],Pan troglodytes,110,data\raw\candidate_records\fasta\chimpanzee_predicted.fasta,data\raw\candidate_records\genbank\chimpanzee_predicted.gb
+mouse,NP_031834.1,NP_031834.1,"cytochrome c, somatic [Mus musculus]",Mus musculus,105,data\raw\candidate_records\fasta\mouse.fasta,data\raw\candidate_records\genbank\mouse.gb
+chicken_1,NP_001072946.1,NP_001072946.1,cytochrome c [Gallus gallus],Gallus gallus,105,data\raw\candidate_records\fasta\chicken_1.fasta,data\raw\candidate_records\genbank\chicken_1.gb
+chicken_2,NP_001385227.1,NP_001385227.1,cytochrome c [Gallus gallus],Gallus gallus,105,data\raw\candidate_records\fasta\chicken_2.fasta,data\raw\candidate_records\genbank\chicken_2.gb
+chicken_3,NP_001385228.1,NP_001385228.1,cytochrome c [Gallus gallus],Gallus gallus,105,data\raw\candidate_records\fasta\chicken_3.fasta,data\raw\candidate_records\genbank\chicken_3.gb
+zebrafish,NP_001002068.1,NP_001002068.1,cytochrome c [Danio rerio],Danio rerio,104,data\raw\candidate_records\fasta\zebrafish.fasta,data\raw\candidate_records\genbank\zebrafish.gb

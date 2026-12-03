@@ -1,0 +1,162 @@
+LOCUS       NP_061820                105 aa            linear   PRI 29-APR-2025
+DEFINITION  cytochrome c [Homo sapiens].
+ACCESSION   NP_061820
+VERSION     NP_061820.1
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+DBSOURCE    REFSEQ: accession NM_018947.6
+REFERENCE   1  (residues 1 to 105)
+  AUTHORS   Olarewaju,O., Hu,Y., Tsay,H.C., Yuan,Q., Eimterbaumer,S., Xie,Y.,
+            Qin,R., Ott,M., Sharma,A.D. and Balakrishnan,A.
+  TITLE     MicroRNA miR-20a-5p targets CYCS to inhibit apoptosis in
+            hepatocellular carcinoma
+  JOURNAL   Cell Death Dis 15 (6), 456 (2024)
+   PUBMED   38937450
+  REMARK    GeneRIF: MicroRNA miR-20a-5p targets CYCS to inhibit apoptosis in
+            hepatocellular carcinoma.
+REFERENCE   2  (residues 1 to 105)
+  AUTHORS   Shafaei Pishabad,Z. and Ledgerwood,E.C.
+  TITLE     The Y49H cytochrome c variant enhances megakaryocytic maturation of
+            K-562 cells
+  JOURNAL   Biochim Biophys Acta Mol Basis Dis 1870 (5), 167134 (2024)
+   PUBMED   38531481
+  REMARK    GeneRIF: The Y49H cytochrome c variant enhances megakaryocytic
+            maturation of K-562 cells.
+REFERENCE   3  (residues 1 to 105)
+  AUTHORS   Chin,T.C., Wilbanks,S.M. and Ledgerwood,E.C.
+  TITLE     Altered conformational dynamics contribute to species-specific
+            effects of cytochrome c mutations on caspase activation
+  JOURNAL   J Biol Inorg Chem 29 (2), 169-176 (2024)
+   PUBMED   38472487
+  REMARK    GeneRIF: Altered conformational dynamics contribute to
+            species-specific effects of cytochrome c mutations on caspase
+            activation.
+REFERENCE   4  (residues 1 to 105)
+  AUTHORS   Li,Y.Y., Long,S.S., Yu,L., Liu,A.K., Gao,S.Q., Tan,X. and Lin,Y.W.
+  TITLE     Effects of naturally occurring S47F/A mutations on the structure and
+            function of human cytochrome c
+  JOURNAL   J Inorg Biochem 246, 112296 (2023)
+   PUBMED   37356378
+  REMARK    GeneRIF: Effects of naturally occurring S47F/A mutations on the
+            structure and function of human cytochrome c.
+REFERENCE   5  (residues 1 to 105)
+  AUTHORS   Zhang,Z. and Gerstein,M.
+  TITLE     The human genome has 49 cytochrome c pseudogenes, including a relic
+            of a primordial gene that still functions in mouse
+  JOURNAL   Gene 312, 61-72 (2003)
+   PUBMED   12909341
+REFERENCE   6  (residues 1 to 105)
+  AUTHORS   Lynch,S.R., Sherman,D. and Copeland,R.A.
+  TITLE     Cytochrome c binding affects the conformation of cytochrome a in
+            cytochrome c oxidase
+  JOURNAL   J Biol Chem 267 (1), 298-302 (1992)
+   PUBMED   1309738
+REFERENCE   7  (residues 1 to 105)
+  AUTHORS   Garber,E.A. and Margoliash,E.
+  TITLE     Interaction of cytochrome c with cytochrome c oxidase: an
+            understanding of the high- to low-affinity transition
+  JOURNAL   Biochim Biophys Acta 1015 (2), 279-287 (1990)
+   PUBMED   2153405
+REFERENCE   8  (residues 1 to 105)
+  AUTHORS   Evans,M.J. and Scarpulla,R.C.
+  TITLE     The human somatic cytochrome c gene: two classes of processed
+            pseudogenes demarcate a period of rapid molecular evolution
+  JOURNAL   Proc Natl Acad Sci U S A 85 (24), 9625-9629 (1988)
+   PUBMED   2849112
+REFERENCE   9  (residues 1 to 105)
+  AUTHORS   Bedetti,C.D.
+  TITLE     Immunocytochemical demonstration of cytochrome c oxidase with an
+            immunoperoxidase method: a specific stain for mitochondria in
+            formalin-fixed and paraffin-embedded human tissues
+  JOURNAL   J Histochem Cytochem 33 (5), 446-452 (1985)
+   PUBMED   2580882
+REFERENCE   10  (residues 1 to 105)
+  AUTHORS   Ng,S., Smith,M.B., Smith,H.T. and Millett,F.
+  TITLE     Effect of modification of individual cytochrome c lysines on the
+            reaction with cytochrome b5
+  JOURNAL   Biochemistry 16 (23), 4975-4978 (1977)
+   PUBMED   199233
+COMMENT     ##Evidence-Data-START##
+            Transcript exon combination :: AL713681.1, BC009582.1 [ECO:0000332]
+            RNAseq introns :: single sample supports all introns SAMEA1968189,
+            SAMEA1968540 [ECO:0000348]
+            ##Evidence-Data-END##
+            ##RefSeq-Attributes-START##
+            gene product(s) localized to mito. :: reported by MitoCarta
+            MANE Ensembl match :: ENST00000305786.7/ ENSP00000307786.2
+            RefSeq Select criteria :: based on single protein-coding transcript
+            ##RefSeq-Attributes-END##
+            REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from DB447825.1, BC024216.1,
+            AC007487.2 and AI365318.1.
+            Summary: This gene encodes a small heme protein that functions as a
+            central component of the electron transport chain in mitochondria.
+            The encoded protein associates with the inner membrane of the
+            mitochondrion where it accepts electrons from cytochrome b and
+            transfers them to the cytochrome oxidase complex. This protein is
+            also involved in initiation of apoptosis. Mutations in this gene
+            are associated with autosomal dominant nonsyndromic
+            thrombocytopenia. Numerous processed pseudogenes of this gene are
+            found throughout the human genome.[provided by RefSeq, Jul 2010].
+            Sequence Note: This RefSeq record was created from transcript and
+            genomic sequence data to make the sequence consistent with the
+            reference genome assembly. The genomic coordinates used for the
+            transcript record were based on transcript alignments.
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+FEATURES             Location/Qualifiers
+     source          1..105
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="7"
+                     /map="7p15.3"
+     Protein         1..105
+                     /product="cytochrome c"
+                     /calculated_mol_wt="11618"
+     Region          2..100
+                     /region_name="Cyc7"
+                     /note="Cytochrome c2 [Energy production and conversion];
+                     COG3474"
+                     /db_xref="CDD:442697"
+     Site            2
+                     /site_type="acetylation"
+                     /note="N-acetylglycine.
+                     /evidence=ECO:0000269|PubMed:13933734; propagated from
+                     UniProtKB/Swiss-Prot (P99999.2)"
+     Site            49
+                     /site_type="phosphorylation"
+                     /note="Phosphotyrosine.
+                     /evidence=ECO:0000250|UniProtKB:P62894; propagated from
+                     UniProtKB/Swiss-Prot (P99999.2)"
+     Site            73
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine, alternate.
+                     /evidence=ECO:0000250|UniProtKB:P62897; propagated from
+                     UniProtKB/Swiss-Prot (P99999.2)"
+     Site            98
+                     /site_type="phosphorylation"
+                     /note="Phosphotyrosine.
+                     /evidence=ECO:0000250|UniProtKB:P62894; propagated from
+                     UniProtKB/Swiss-Prot (P99999.2)"
+     Site            100
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000250|UniProtKB:P62897; propagated from
+                     UniProtKB/Swiss-Prot (P99999.2)"
+     CDS             1..105
+                     /gene="CYCS"
+                     /gene_synonym="CYC; HCS; THC4"
+                     /coded_by="NM_018947.6:70..387"
+                     /db_xref="CCDS:CCDS5393.1"
+                     /db_xref="GeneID:54205"
+                     /db_xref="HGNC:HGNC:19986"
+                     /db_xref="MIM:123970"
+ORIGIN
+        1 mgdvekgkki fimkcsqcht vekggkhktg pnlhglfgrk tgqapgysyt aanknkgiiw
+       61 gedtlmeyle npkkyipgtk mifvgikkke eradliaylk katne
+//

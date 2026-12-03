@@ -1,0 +1,6 @@
+species,label,original_accession,length_aa,selection_reason
+Homo sapiens,Human,NP_061820.1,105,Reference human CYCS protein
+Pan troglodytes,Chimpanzee,NP_001065289.1,105,CYCS RefSeq candidate; preferred over predicted alternative
+Mus musculus,Mouse,NP_031834.1,105,Validated somatic Cycs protein
+Gallus gallus,Chicken,NP_001072946.1,105,Validated CYCS record; identical sequence to two other chicken records
+Danio rerio,Zebrafish,NP_001002068.1,104,Cycsb protein annotated as orthologous to human CYCS

@@ -1,0 +1,9 @@
+file,accession,organism,description,length_aa,gene_names,products,protein_ids,db_xrefs,sequence_sha256
+chicken_1.gb,NP_001072946.1,Gallus gallus,cytochrome c [Gallus gallus],105,CYCS,cytochrome c,,CDD:442697; CGNC:8375; GeneID:420624; taxon:9031,1445f4f58a3aee62abd411387a26256a77f8e33e1d1fa3b8f3b19c8c22bb102c
+chicken_2.gb,NP_001385227.1,Gallus gallus,cytochrome c [Gallus gallus],105,CYCS,cytochrome c,,CDD:442697; CGNC:8375; GeneID:420624; taxon:9031,1445f4f58a3aee62abd411387a26256a77f8e33e1d1fa3b8f3b19c8c22bb102c
+chicken_3.gb,NP_001385228.1,Gallus gallus,cytochrome c [Gallus gallus],105,CYCS,cytochrome c,,CDD:442697; CGNC:8375; GeneID:420624; taxon:9031,1445f4f58a3aee62abd411387a26256a77f8e33e1d1fa3b8f3b19c8c22bb102c
+chimpanzee_predicted.gb,XP_009429932.1,Pan troglodytes,cytochrome c [Pan troglodytes],110,LOC104002760,cytochrome c,,CDD:473872; GeneID:104002760; taxon:9598,607299d9974acea83a5d9bca4128c5b2f738d647e075ac34b8acd66101e76384
+chimpanzee_refseq.gb,NP_001065289.1,Pan troglodytes,cytochrome c [Pan troglodytes],105,CYCS,cytochrome c,,CDD:442697; GeneID:744779; VGNC:VGNC:14767; taxon:9598,5e0b0254ee34f62546efdffc29fcf59e44b184deee0bce126d0a7541dccd6c13
+human.gb,NP_061820.1,Homo sapiens,cytochrome c [Homo sapiens],105,CYCS,cytochrome c,,CCDS:CCDS5393.1; CDD:442697; GeneID:54205; HGNC:HGNC:19986; MIM:123970; taxon:9606,5e0b0254ee34f62546efdffc29fcf59e44b184deee0bce126d0a7541dccd6c13
+mouse.gb,NP_031834.1,Mus musculus,"cytochrome c, somatic [Mus musculus]",105,Cycs,"cytochrome c, somatic",,CCDS:CCDS20131.1; CDD:442697; GeneID:13063; MGI:MGI:88578; taxon:10090,3f3d713e3792d5616d718b6b3d2675d7f885aa694e6d02f59c12e1cf1e142213
+zebrafish.gb,NP_001002068.1,Danio rerio,cytochrome c [Danio rerio],104,cycsb,cytochrome c,,CDD:442697; GeneID:415158; ZFIN:ZDB-GENE-040625-38; taxon:7955,777ab4bd40078da540c5f7941a975a84f6e97d0285fec5cc7d5c217f31053984

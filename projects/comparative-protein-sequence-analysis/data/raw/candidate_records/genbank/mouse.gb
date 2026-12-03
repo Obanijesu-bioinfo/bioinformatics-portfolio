@@ -1,0 +1,153 @@
+LOCUS       NP_031834                105 aa            linear   ROD 28-JUL-2026
+DEFINITION  cytochrome c, somatic [Mus musculus].
+ACCESSION   NP_031834
+VERSION     NP_031834.1
+KEYWORDS    RefSeq; RefSeq Select.
+SOURCE      Mus musculus (house mouse)
+  ORGANISM  Mus musculus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Glires; Rodentia; Myomorpha;
+            Muroidea; Muridae; Murinae; Mus; Mus.
+DBSOURCE    REFSEQ: accession NM_007808.5
+REFERENCE   1  (residues 1 to 105)
+  AUTHORS   Menendez-Montes,I., Marin-Vicente,C., Mukherjee,S., Ahmed,M.S.,
+            Gomez,M.J., Anene-Nzelu,C.G., Lee,C.J.M., Koslowski,S.,
+            Solmonson,A., Tassin,T., Ali,S.R., Pessoa,P., Elnwasany,A.,
+            Lam,N.T., Thet,S., Calvo,E., Cardoso,A.C., Pereira,A.H.M., Xiao,F.,
+            Wang,P., Mohamed,A., El-Feky,H., Elghamry,A., Gancedo-Alonso,G.,
+            Nguyen,N.U.N., Hsu,C.C., Westfall,A.K., DeBerardinis,R., Foo,R.S.,
+            Kinter,M., Presse,S., Xing,C., Szweda,L., Aroumougame,A.,
+            Sanchez-Cabo,F., Enriquez,J.A., Torres,M., Vazquez,J. and Sadek,H.A.
+  TITLE     Mitochondria directly interact with the nuclear pore complex
+  JOURNAL   Nature 654 (8119), 786-797 (2026)
+   PUBMED   42271060
+REFERENCE   2  (residues 1 to 105)
+  AUTHORS   Deng,Q., Gu,X., Feng,J., Xiang,J., Li,X., Weng,W., Zamponi,G.W.,
+            Huang,O., Pan,S.J. and Li,Y.
+  TITLE     N-terminal alpha-amino SUMOylation promotes
+            phosphorylation-independent cofilin-1 translocation to the
+            mitochondrial matrix and induces apoptosis
+  JOURNAL   Nat Commun 16 (1), 11687 (2025)
+   PUBMED   41309693
+REFERENCE   3  (residues 1 to 105)
+  AUTHORS   Olarewaju,O., Hu,Y., Tsay,H.C., Yuan,Q., Eimterbaumer,S., Xie,Y.,
+            Qin,R., Ott,M., Sharma,A.D. and Balakrishnan,A.
+  TITLE     MicroRNA miR-20a-5p targets CYCS to inhibit apoptosis in
+            hepatocellular carcinoma
+  JOURNAL   Cell Death Dis 15 (6), 456 (2024)
+   PUBMED   38937450
+  REMARK    GeneRIF: MicroRNA miR-20a-5p targets CYCS to inhibit apoptosis in
+            hepatocellular carcinoma.
+REFERENCE   4  (residues 1 to 105)
+  AUTHORS   Chin,T.C., Wilbanks,S.M. and Ledgerwood,E.C.
+  TITLE     Altered conformational dynamics contribute to species-specific
+            effects of cytochrome c mutations on caspase activation
+  JOURNAL   J Biol Inorg Chem 29 (2), 169-176 (2024)
+   PUBMED   38472487
+  REMARK    GeneRIF: Altered conformational dynamics contribute to
+            species-specific effects of cytochrome c mutations on caspase
+            activation.
+REFERENCE   5  (residues 1 to 105)
+  AUTHORS   Soma,S., Murakami,K., Fukuchi,Y., Kunimoto,H. and Nakajima,H.
+  TITLE     O-Linked N-Acetylglucosamine Transferase Ensures Survival of Mouse
+            Fetal Liver Hematopoietic Progenitors Partly by Regulating Bcl-xL
+            and Oxidative Phosphorylation
+  JOURNAL   Stem Cells 42 (1), 55-63 (2024)
+   PUBMED   37813816
+REFERENCE   6  (residues 1 to 105)
+  AUTHORS   Hake,L.E., Alcivar,A.A. and Hecht,N.B.
+  TITLE     Changes in mRNA length accompany translational regulation of the
+            somatic and testis-specific cytochrome c genes during
+            spermatogenesis in the mouse
+  JOURNAL   Development 110 (1), 249-257 (1990)
+   PUBMED   1964409
+REFERENCE   7  (residues 1 to 105)
+  AUTHORS   Virbasius,J.V. and Scarpulla,R.C.
+  TITLE     Structure and expression of rodent genes encoding the
+            testis-specific cytochrome c. Differences in gene structure and
+            evolution between somatic and testicular variants
+  JOURNAL   J Biol Chem 263 (14), 6791-6796 (1988)
+   PUBMED   2834389
+REFERENCE   8  (residues 1 to 105)
+  AUTHORS   Limbach,K.J. and Wu,R.
+  TITLE     Characterization of a mouse somatic cytochrome c gene and three
+            cytochrome c pseudogenes
+  JOURNAL   Nucleic Acids Res 13 (2), 617-630 (1985)
+   PUBMED   2987801
+REFERENCE   9  (residues 1 to 105)
+  AUTHORS   Carlson,S.S., Mross,G.A., Wilson,A.C., Mead,R.T., Wolin,L.D.,
+            Bowers,S.F., Foley,N.T., Muijsers,A.O. and Margoliash,E.
+  TITLE     Primary structure of mouse, rat, and guinea pig cytochrome c
+  JOURNAL   Biochemistry 16 (7), 1437-1442 (1977)
+   PUBMED   191069
+REFERENCE   10  (residues 1 to 105)
+  AUTHORS   Hennig,B.
+  TITLE     Change of cytochrome c structure during development of the mouse
+  JOURNAL   Eur J Biochem 55 (1), 167-183 (1975)
+   PUBMED   240690
+COMMENT     ##Evidence-Data-START##
+            Transcript exon combination :: AK143887.1, BC034363.1 [ECO:0000332]
+            RNAseq introns :: single sample supports all introns SAMN00849374,
+            SAMN00849375 [ECO:0000348]
+            ##Evidence-Data-END##
+            ##RefSeq-Attributes-START##
+            gene product(s) localized to mito. :: reported by MitoCarta
+            RefSeq Select criteria :: based on single protein-coding transcript
+            ##RefSeq-Attributes-END##
+            VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            AC153386.3, BY311395.1 and AK143887.1.
+            On Dec 17, 2003 this sequence version replaced XP_359023.1.
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+FEATURES             Location/Qualifiers
+     source          1..105
+                     /organism="Mus musculus"
+                     /strain="C57BL/6"
+                     /db_xref="taxon:10090"
+                     /chromosome="6"
+                     /map="6 24.32 cM"
+     Protein         1..105
+                     /product="cytochrome c, somatic"
+                     /calculated_mol_wt="11474"
+     Region          2..100
+                     /region_name="Cyc7"
+                     /note="Cytochrome c2 [Energy production and conversion];
+                     COG3474"
+                     /db_xref="CDD:442697"
+     Site            2
+                     /site_type="acetylation"
+                     /note="N-acetylglycine.
+                     /evidence=ECO:0000269|PubMed:191069; propagated from
+                     UniProtKB/Swiss-Prot (P62897.2)"
+     Site            49
+                     /site_type="phosphorylation"
+                     /note="Phosphotyrosine.
+                     /evidence=ECO:0000250|UniProtKB:P62894; propagated from
+                     UniProtKB/Swiss-Prot (P62897.2)"
+     Site            73
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine, alternate.
+                     /evidence=ECO:0007744|PubMed:23576753; propagated from
+                     UniProtKB/Swiss-Prot (P62897.2)"
+     Site            98
+                     /site_type="phosphorylation"
+                     /note="Phosphotyrosine.
+                     /evidence=ECO:0000250|UniProtKB:P62894; propagated from
+                     UniProtKB/Swiss-Prot (P62897.2)"
+     Site            100
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:23576753; propagated from
+                     UniProtKB/Swiss-Prot (P62897.2)"
+     CDS             1..105
+                     /gene="Cycs"
+                     /coded_by="NM_007808.5:163..480"
+                     /db_xref="CCDS:CCDS20131.1"
+                     /db_xref="GeneID:13063"
+                     /db_xref="MGI:MGI:88578"
+ORIGIN
+        1 mgdvekgkki fvqkcaqcht vekggkhktg pnlhglfgrk tgqaagfsyt danknkgitw
+       61 gedtlmeyle npkkyipgtk mifagikkkg eradliaylk katne
+//

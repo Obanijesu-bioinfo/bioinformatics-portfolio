@@ -1,0 +1,21 @@
+# Third-party binaries (Clustal Omega is GPL-2.0; obtain separately — see README)
+tools/
+*.exe
+*.dll
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local secrets
+.env

@@ -1,0 +1,56 @@
+LOCUS       XP_009429932             110 aa            linear   PRI 22-MAY-2026
+DEFINITION  cytochrome c [Pan troglodytes].
+ACCESSION   XP_009429932
+VERSION     XP_009429932.1
+DBLINK      BioProject: PRJNA945513
+KEYWORDS    RefSeq.
+SOURCE      Pan troglodytes (chimpanzee)
+  ORGANISM  Pan troglodytes
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Pan.
+DBSOURCE    REFSEQ: accession XM_009431657.3
+COMMENT     ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI RefSeq
+            Annotation Status           :: Updated annotation
+            Annotation Name             :: GCF_028858775.2-RS_2026_05
+            Annotation Pipeline :: NCBI Eukaryotic Genome Annotation Pipeline
+            (EGAP)
+            Annotation Software Version :: 10.5
+            Annotation Method :: Best-placed RefSeq; Gnomon; cmsearch;
+            tRNAscan-SE
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            Annotation Date             :: 05/20/2026
+            ##Genome-Annotation-Data-END##
+            MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_072398) annotated using gene prediction method: Gnomon.
+            Also see:
+            Documentation of NCBI's Annotation Process
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..110
+                     /organism="Pan troglodytes"
+                     /isolate="AG18354"
+                     /db_xref="taxon:9598"
+                     /chromosome="1"
+                     /sex="male"
+                     /cell_line="AG18354"
+                     /cell_type="lymphoblastoid"
+                     /tissue_type="blood"
+     Protein         1..110
+                     /product="cytochrome c"
+                     /calculated_mol_wt="12075"
+     Region          2..104
+                     /region_name="DHOR"
+                     /note="Di-haem oxidoreductase, putative peroxidase;
+                     cl21467"
+                     /db_xref="CDD:473872"
+     CDS             1..110
+                     /gene="LOC104002760"
+                     /coded_by="XM_009431657.3:88..420"
+                     /db_xref="GeneID:104002760"
+ORIGIN
+        1 mgdvekgkki fvqkcaqcht vekggkhktg pnlhglfrqk tgqavgfsyt danknkgiiw
+       61 gedtlmeyle npkkyipgtk mifagikkka ekadltaylk katndktnvs
+//
