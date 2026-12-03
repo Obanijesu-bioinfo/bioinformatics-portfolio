@@ -1,0 +1,113 @@
+LOCUS       NP_001002068             104 aa            linear   VRT 24-AUG-2026
+DEFINITION  cytochrome c [Danio rerio].
+ACCESSION   NP_001002068
+VERSION     NP_001002068.1
+KEYWORDS    RefSeq.
+SOURCE      Danio rerio (zebrafish)
+  ORGANISM  Danio rerio
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Ostariophysi; Cypriniformes;
+            Danionidae; Danioninae; Danio.
+DBSOURCE    REFSEQ: accession NM_001002068.1
+REFERENCE   1  (residues 1 to 104)
+  AUTHORS   Lin,J., Li,X., Lu,K., Song,K., Wang,L., Dai,W., Mohamed,M. and
+            Zhang,C.
+  TITLE     Low Phosphorus Causes Hepatic Energy Metabolism Disorder Through
+            Dynamin-Related Protein 1-Mediated Mitochondrial Fission in Fish
+  JOURNAL   J Nutr 155 (1), 132-152 (2025)
+   PUBMED   39491675
+REFERENCE   2  (residues 1 to 104)
+  AUTHORS   Banu,S., Gaur,N., Nair,S., Ravikrishnan,T., Khan,S., Mani,S.,
+            Bharathi,S., Mandal,K., Kuram,N.A., Vuppaladadium,S., Ravi,R.,
+            Murthy,C.L.N., Quoseena,M., Babu,N.S. and Idris,M.M.
+  TITLE     Understanding the complexity of epimorphic regeneration in zebrafish
+            caudal fin tissue: A transcriptomic and proteomic approach
+  JOURNAL   Genomics 114 (2), 110300 (2022)
+   PUBMED   35134499
+REFERENCE   3  (residues 1 to 104)
+  AUTHORS   Kwok,M.L., Meng,Q., Hu,X.L., Chung,C.T. and Chan,K.M.
+  TITLE     Whole-transcriptome sequencing (RNA-seq) study of the ZFL zebrafish
+            liver cell line after acute exposure to Cd2+ ions
+  JOURNAL   Aquat Toxicol 228, 105628 (2020)
+   PUBMED   32971353
+REFERENCE   4  (residues 1 to 104)
+  AUTHORS   Kwok,M.L., Hu,X.L., Meng,Q. and Chan,K.M.
+  TITLE     Whole-transcriptome sequencing (RNA-seq) analyses of the zebrafish
+            liver cell line, ZFL, after acute exposure to Cu2+ ions
+  JOURNAL   Metallomics 12 (5), 732-751 (2020)
+   PUBMED   32202275
+REFERENCE   5  (residues 1 to 104)
+  AUTHORS   Bayes,A., Collins,M.O., Reig-Viader,R., Gou,G., Goulding,D.,
+            Izquierdo,A., Choudhary,J.S., Emes,R.D. and Grant,S.G.
+  TITLE     Evolution of complexity in the zebrafish synapse proteome
+  JOURNAL   Nat Commun 8, 14613 (2017)
+   PUBMED   28252024
+REFERENCE   6  (residues 1 to 104)
+  AUTHORS   Zhou,Z.J. and Sun,L.
+  TITLE     Edwardsiella tarda-Induced Inhibition of Apoptosis: A Strategy for
+            Intracellular Survival
+  JOURNAL   Front Cell Infect Microbiol 6, 76 (2016)
+   PUBMED   27471679
+REFERENCE   7  (residues 1 to 104)
+  AUTHORS   Guh,Y.J., Yang,C.Y., Liu,S.T., Huang,C.J. and Hwang,P.P.
+  TITLE     Oestrogen-related receptor alpha is required for transepithelial H+
+            secretion in zebrafish
+  JOURNAL   Proc Biol Sci 283 (1825), 20152582 (2016)
+   PUBMED   26911965
+REFERENCE   8  (residues 1 to 104)
+  AUTHORS   Elkon,R., Milon,B., Morrison,L., Shah,M., Vijayakumar,S.,
+            Racherla,M., Leitch,C.C., Silipino,L., Hadi,S., Weiss-Gayet,M.,
+            Barras,E., Schmid,C.D., Ait-Lounis,A., Barnes,A., Song,Y.,
+            Eisenman,D.J., Eliyahu,E., Frolenkov,G.I., Strome,S.E., Durand,B.,
+            Zaghloul,N.A., Jones,S.M., Reith,W. and Hertzano,R.
+  TITLE     RFX transcription factors are essential for hearing in mice
+  JOURNAL   Nat Commun 6, 8549 (2015)
+   PUBMED   26469318
+REFERENCE   9  (residues 1 to 104)
+  AUTHORS   Mackay,E.W., Apschner,A. and Schulte-Merker,S.
+  TITLE     Vitamin K reduces hypermineralisation in zebrafish models of PXE and
+            GACI
+  JOURNAL   Development 142 (6), 1095-1101 (2015)
+   PUBMED   25758222
+REFERENCE   10  (residues 1 to 104)
+  AUTHORS   Ozbudak,E.M., Tassy,O. and Pourquie,O.
+  TITLE     Spatiotemporal compartmentalization of key physiological processes
+            during muscle precursor differentiation
+  JOURNAL   Proc Natl Acad Sci U S A 107 (9), 4224-4229 (2010)
+   PUBMED   20160088
+COMMENT     ##Evidence-Data-START##
+            Transcript exon combination :: BC071383.1, CO928414.1 [ECO:0000332]
+            RNAseq introns :: single sample supports all introns SAMEA6786306
+            [ECO:0000348]
+            ##Evidence-Data-END##
+            PROVISIONAL REFSEQ: This record has not yet been subject to final
+            NCBI review. The reference sequence was derived from BC071383.1.
+            On Jul 6, 2005 this sequence version replaced XP_694242.1.
+FEATURES             Location/Qualifiers
+     source          1..104
+                     /organism="Danio rerio"
+                     /db_xref="taxon:7955"
+                     /chromosome="6"
+                     /map="6"
+     Protein         1..104
+                     /product="cytochrome c"
+                     /calculated_mol_wt="11325"
+     Region          2..101
+                     /region_name="Cyc7"
+                     /note="Cytochrome c2 [Energy production and conversion];
+                     COG3474"
+                     /db_xref="CDD:442697"
+     Site            2
+                     /site_type="acetylation"
+                     /note="N-acetylglycine. /evidence=ECO:0000250; propagated
+                     from UniProtKB/Swiss-Prot (Q6IQM2.3)"
+     CDS             1..104
+                     /gene="cycsb"
+                     /gene_synonym="cyc; fk52b01; wu:fk52b01; zgc:86706"
+                     /coded_by="NM_001002068.1:82..396"
+                     /db_xref="GeneID:415158"
+                     /db_xref="ZFIN:ZDB-GENE-040625-38"
+ORIGIN
+        1 mgdvekgkkv fvqkcaqcht venggkhkvg pnlwglfgrk tgqaegfsyt dankskgivw
+       61 gedtlmeyle npkkyipgtk mifagikkkg eradliaylk sats
+//

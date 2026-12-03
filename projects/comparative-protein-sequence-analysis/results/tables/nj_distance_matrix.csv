@@ -1,0 +1,11 @@
+species_1,species_2,identical_positions,compared_positions,percent_identity,p_distance,poisson_distance
+human,chimpanzee,105,105,100.0,0.0,0.0
+human,mouse,96,105,91.43,0.085714,0.089612
+human,chicken,92,105,87.62,0.12381,0.132172
+human,zebrafish,88,104,84.62,0.153846,0.167054
+chimpanzee,mouse,96,105,91.43,0.085714,0.089612
+chimpanzee,chicken,92,105,87.62,0.12381,0.132172
+chimpanzee,zebrafish,88,104,84.62,0.153846,0.167054
+mouse,chicken,97,105,92.38,0.07619,0.079249
+mouse,zebrafish,95,104,91.35,0.086538,0.090514
+chicken,zebrafish,93,104,89.42,0.105769,0.111791

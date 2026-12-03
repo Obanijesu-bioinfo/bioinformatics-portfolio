@@ -1,0 +1,11 @@
+species_1,species_2,identical_positions,compared_positions,percent_identity
+human,chimpanzee,105,105,100.0
+human,mouse,96,105,91.43
+human,chicken,92,105,87.62
+human,zebrafish,88,104,84.62
+chimpanzee,mouse,96,105,91.43
+chimpanzee,chicken,92,105,87.62
+chimpanzee,zebrafish,88,104,84.62
+mouse,chicken,97,105,92.38
+mouse,zebrafish,95,104,91.35
+chicken,zebrafish,93,104,89.42

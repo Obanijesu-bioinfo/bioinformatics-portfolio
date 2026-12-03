@@ -1,0 +1,84 @@
+LOCUS       NP_001385228             105 aa            linear   VRT 30-APR-2025
+DEFINITION  cytochrome c [Gallus gallus].
+ACCESSION   NP_001385228
+VERSION     NP_001385228.1
+KEYWORDS    RefSeq.
+SOURCE      Gallus gallus (chicken)
+  ORGANISM  Gallus gallus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Archelosauria; Archosauria; Dinosauria; Saurischia; Theropoda;
+            Coelurosauria; Aves; Neognathae; Galloanserae; Galliformes;
+            Phasianidae; Phasianinae; Gallus.
+DBSOURCE    REFSEQ: accession NM_001398299.1
+REFERENCE   1  (residues 1 to 105)
+  AUTHORS   Tang,H., Finn,R.D. and Thomas,P.D.
+  TITLE     TreeGrafter: phylogenetic tree-based annotation of proteins with
+            Gene Ontology terms and other annotations
+  JOURNAL   Bioinformatics 35 (3), 518-520 (2019)
+   PUBMED   30032202
+REFERENCE   2  (residues 1 to 105)
+  AUTHORS   Burge,S., Kelly,E., Lonsdale,D., Mutowo-Muellenet,P., McAnulla,C.,
+            Mitchell,A., Sangrador-Vegas,A., Yong,S.Y., Mulder,N. and Hunter,S.
+  TITLE     Manual GO annotation of predictive protein signatures: the InterPro
+            approach to GO curation
+  JOURNAL   Database (Oxford) 2012, bar068 (2012)
+   PUBMED   22301074
+REFERENCE   3  (residues 1 to 105)
+  AUTHORS   Sanders,E.J. and Parker,E.
+  TITLE     The role of mitochondria, cytochrome c and caspase-9 in embryonic
+            lens fibre cell denucleation
+  JOURNAL   J Anat 201 (2), 121-135 (2002)
+   PUBMED   12220121
+REFERENCE   4  (residues 1 to 105)
+  AUTHORS   Limbach,K.J. and Wu,R.
+  TITLE     Isolation and characterization of two alleles of the chicken
+            cytochrome c gene
+  JOURNAL   Nucleic Acids Res 11 (24), 8931-8950 (1983)
+   PUBMED   6324108
+REFERENCE   5  (residues 1 to 105)
+  AUTHORS   Chan,S.K. and Margoliash,E.
+  TITLE     Amino acid sequence of chicken heart cytochrome c
+  JOURNAL   J Biol Chem 241 (2), 507-515 (1966)
+   PUBMED   5903744
+COMMENT     ##Evidence-Data-START##
+            Transcript exon combination :: HAEL01001843.1, HAEK01085310.1
+            [ECO:0000332]
+            RNAseq introns :: single sample supports all introns SAMEA103992639,
+            SAMN06143078 [ECO:0000348]
+            ##Evidence-Data-END##
+            ##RefSeq-Attributes-START##
+            gene product(s) localized to mito. :: inferred from homology
+            ##RefSeq-Attributes-END##
+            VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            JAENSK010000037.1.
+            On Dec 14, 2021 this sequence version replaced XP_015136938.1.
+FEATURES             Location/Qualifiers
+     source          1..105
+                     /organism="Gallus gallus"
+                     /db_xref="taxon:9031"
+                     /chromosome="2"
+                     /map="2"
+     Protein         1..105
+                     /product="cytochrome c"
+                     /calculated_mol_wt="11579"
+     Region          2..100
+                     /region_name="Cyc7"
+                     /note="Cytochrome c2 [Energy production and conversion];
+                     COG3474"
+                     /db_xref="CDD:442697"
+     Site            2
+                     /site_type="acetylation"
+                     /note="N-acetylglycine.
+                     /evidence=ECO:0000269|PubMed:5903744; propagated from
+                     UniProtKB/Swiss-Prot (P67881.2)"
+     CDS             1..105
+                     /gene="CYCS"
+                     /gene_synonym="CYC"
+                     /coded_by="NM_001398299.1:110..427"
+                     /db_xref="CGNC:8375"
+                     /db_xref="GeneID:420624"
+ORIGIN
+        1 mgdiekgkki fvqkcsqcht vekggkhktg pnlhglfgrk tgqaegfsyt danknkgitw
+       61 gedtlmeyle npkkyipgtk mifagikkks ervdliaylk datsk
+//

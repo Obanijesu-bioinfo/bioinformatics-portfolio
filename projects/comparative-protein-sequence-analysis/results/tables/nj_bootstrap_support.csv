@@ -1,0 +1,5 @@
+split,complement,in_primary_tree,primary_internal_branch_length,replicates_total,replicates_present,replicates_positive_branch,replicates_zero_branch,replicates_negative_branch,replicates_absent,standard_support_pct,positive_branch_support_pct
+"{chimpanzee, human}","{chicken, mouse, zebrafish}",True,0.077171699,1000,1000,1000,0,0,0,100.0,100.0
+"{chimpanzee, human, mouse}","{chicken, zebrafish}",True,0.016545527,1000,724,723,1,0,276,72.4,72.3
+"{chicken, chimpanzee, human}","{mouse, zebrafish}",False,,1000,262,262,0,0,738,26.2,26.2
+"{chicken, mouse}","{chimpanzee, human, zebrafish}",False,,1000,14,14,0,0,986,1.4,1.4
