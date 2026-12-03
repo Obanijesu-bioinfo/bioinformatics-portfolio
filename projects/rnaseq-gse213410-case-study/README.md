@@ -6,13 +6,13 @@
 **Field:** Bioinformatics | Computational Biology | Transcriptomics  
 **Organism:** *Homo sapiens*
 
-**Contents:** [Overview](#1-project-overview) · [Design](#3-dataset-and-experimental-design) · [Where the counts came from](#31-where-the-counts-came-from) · [Workflow](#5-analytical-workflow) · [Key findings](#6-key-findings) · [Phase 8 gene annotation](#65-phase-8-annotation-and-interpretation-of-selected-genes) · [Limitations](#7-challenges-and-limitations) · [Evidence map](#9-reproducibility-and-evidence-map) · [Regenerating figures](#91-regenerating-the-case-study-figures-and-validating-this-readme) · [Figures](#10-visual-results) · [Supplementary figures](#108-supplementary-figures)
+**Contents:** [Overview](#1-project-overview) · [Design](#3-dataset-and-experimental-design) · [Where the counts came from](#31-where-the-counts-came-from) · [Workflow](#5-analytical-workflow) · [Key findings](#6-key-findings) · [Phase 8 gene annotation](#65-phase-8-annotation-and-interpretation-of-selected-genes) · [Limitations](#7-challenges-and-limitations) · [Evidence map](#9-reproducibility-and-evidence-map) · [Regenerating figures](#91-regenerating-the-case-study-figures-and-validating-this-readme) · [Figures](#10-visual-results) · [Supplementary figures](#108-supplementary-figures) · [References](#11-references)
 
 ## 1. Project Overview
 
 This project investigates gene-expression patterns associated with 5-OXO-ETE and Calcitriol treatments in two human stem cell models using publicly available RNA-sequencing data.
 
-The analysis was conducted using the GSE213410 dataset from the NCBI Gene Expression Omnibus (GEO). It started from the transcript-level read-count estimates supplied with the dataset, not from raw sequencing reads (see [Section 3.1](#31-where-the-counts-came-from)). It involved data exploration, quality control, experimental-design validation, transcript-to-gene aggregation, differential expression analysis, functional enrichment, and annotation and cautious interpretation of selected genes.
+The analysis was conducted using the GSE213410 dataset from the NCBI Gene Expression Omnibus (GEO) [1, 2]. It started from the transcript-level read-count estimates supplied with the dataset, not from raw sequencing reads (see [Section 3.1](#31-where-the-counts-came-from)). It involved data exploration, quality control, experimental-design validation, transcript-to-gene aggregation, differential expression analysis, functional enrichment, and annotation and cautious interpretation of selected genes.
 
 The objective was to develop practical skills in RNA-seq data analysis and understand how computational methods can be used to investigate gene-expression changes in biological experiments.
 
@@ -27,7 +27,7 @@ These comparisons were analysed independently because they involved different ce
 
 ## 3. Dataset and Experimental Design
 
-The project used the GSE213410 transcript read-count dataset, containing 12 samples.
+The project used the GSE213410 transcript read-count dataset, containing 12 samples. GEO links the series to the original study by Liu et al. (2024) [3].
 
 | Comparison | Control | Treatment | Replicates |
 |---|---|---|---|
@@ -42,10 +42,10 @@ This project did **not** run a raw-read-to-count pipeline. No reads were aligned
 
 | Step | Performed by | What it did |
 |---|---|---|
-| Alignment and transcript quantification | Data submitters | Reads were aligned with HISAT2, and transcript-level coverage was estimated with StringTie 1.3.3b. |
+| Alignment and transcript quantification | Data submitters | Reads were aligned with HISAT2 [4], and transcript-level coverage was estimated with StringTie 1.3.3b [5]. |
 | Count estimation | Data submitters | Integer counts follow StringTie's `prepDE.py` formula: coverage × transcript length / read length, rounded up, for each transcript. They are **coverage-derived estimates**, not unique-read counts. |
-| Transcript-to-gene aggregation | This project (Phase 5) | The 226,788 Ensembl transcripts (ENST) were summed into Ensembl release 97 genes. Every ENST mapped to exactly one gene, so this is a plain sum that allocates nothing between genes. The 27,832 novel StringTie transcripts (TCONS), holding 6.5% of counts, have no gene annotation and were excluded. |
-| Differential expression | This project (Phase 6) | DESeq2 on the gene-level sums. |
+| Transcript-to-gene aggregation | This project (Phase 5) | The 226,788 Ensembl transcripts (ENST) were summed into Ensembl release 97 [6] genes. Every ENST mapped to exactly one gene, so this is a plain sum that allocates nothing between genes. The 27,832 novel StringTie transcripts (TCONS), holding 6.5% of counts, have no gene annotation and were excluded. |
+| Differential expression | This project (Phase 6) | DESeq2 [7] on the gene-level sums. |
 
 Because the counts are estimates, any ambiguity between transcripts from overlapping gene models arises in StringTie's transcript-level estimation. That step was not examined in this project. Details: [PHASE6_REPORT.md, Section 1](../../results/PHASE6_REPORT.md) and [PHASE5_REPORT.md](../../results/PHASE5_REPORT.md).
 
@@ -55,19 +55,20 @@ Because the counts are estimates, any ambiguity between transcripts from overlap
 - **overlapping gene models**, such as the two MATR3 records ([Section 6.6](#66-the-two-matr3-gene-models)), whose transcripts can be compatible with the same reads;
 - **readthrough models**, which span two or more neighbouring genes.
 
-For these genes, a significant result may partly reflect how StringTie estimated similar or overlapping transcripts, not only a change in that gene's expression. Such results are therefore not treated as independent signals. Read assignment was not examined in this project, and none of these results has been shown to be an artefact. Re-quantifying the raw reads (BioProject PRJNA880672) was outside this project's scope and would be a possible future validation step.
+For these genes, a significant result may partly reflect how StringTie estimated similar or overlapping transcripts, not only a change in that gene's expression. Such results are therefore not treated as independent signals. Read assignment was not examined in this project, and none of these results has been shown to be an artefact. Re-quantifying the raw reads (BioProject PRJNA880672, Sequence Read Archive [8]) was outside this project's scope and would be a possible future validation step.
 
 ## 4. Tools and Technologies
 
-- **R:** Statistical analysis and data visualisation.
-- **DESeq2:** Differential expression analysis.
-- **clusterProfiler:** Functional enrichment analysis.
-- **ReactomePA:** Reactome pathway enrichment.
-- **fgsea:** Gene Set Enrichment Analysis (run through clusterProfiler).
+- **R [9]:** Statistical analysis and data visualisation.
+- **DESeq2 [7]:** Differential expression analysis, with apeglm [10] log2 fold-change shrinkage.
+- **clusterProfiler [11, 12]:** Functional enrichment analysis.
+- **ReactomePA [13]:** Reactome pathway enrichment.
+- **fgsea [14]:** Gene Set Enrichment Analysis [15] (run through clusterProfiler).
 - **Python:** Dataset exploration, quality-control workflows and Phase 8 annotation retrieval.
-- **Pandas, Matplotlib and scikit-learn:** Data handling, visualisation and principal component analysis.
+- **Pandas [16], Matplotlib [17] and scikit-learn [18]:** Data handling, visualisation and principal component analysis.
+- **Bioconductor [19] annotation packages:** Ensembl-to-Entrez gene ID mapping in Phase 7 (ensembldb [20], with the Ensembl 97 EnsDb record AH73881 from AnnotationHub) and gene-set annotation for enrichment (org.Hs.eg.db, GO.db and reactome.db; KEGGREST recorded the KEGG release information). Versions are listed in [PHASE7_REPORT.md](../../results/PHASE7_REPORT.md) and [phase7_database_versions.csv](../../results/tables/phase7_database_versions.csv).
 - **Git and GitHub:** Version control and project documentation.
-- **NCBI GEO, Ensembl and UniProtKB:** Public data and reference annotation resources. Ensembl release 97 provided the gene models, and UniProtKB release 2026_04 provided protein function annotation in Phase 8.
+- **NCBI GEO [1, 2], Ensembl [6] and UniProtKB [21]:** Public data and reference annotation resources. Ensembl release 97 provided the gene models, and UniProtKB release 2026_04 provided protein function annotation in Phase 8.
 
 ## 5. Analytical Workflow
 
@@ -79,7 +80,7 @@ The project was completed in eight phases:
 4. Sample metadata validation and experimental-design assessment.
 5. Transcript-to-gene aggregation and gene-level quality control.
 6. Differential expression analysis using DESeq2.
-7. Functional enrichment analysis using GO, KEGG and Reactome, alongside GSEA.
+7. Functional enrichment analysis using GO [22, 23], KEGG [24, 25] and Reactome [26], alongside GSEA [15].
 8. Gene annotation, functional annotation and biological interpretation of eight selected genes (nine Ensembl gene records).
 
 ## 6. Key Findings
@@ -94,7 +95,7 @@ The underlying cause could not be established from the available GEO data, which
 
 ### 6.2 Differential Expression Analysis
 
-Using an adjusted p-value threshold of 0.05:
+Using a Benjamini–Hochberg [27] adjusted p-value threshold of 0.05:
 
 | Comparison | Genes retained after prefiltering | Genes with valid p-values | Genes with adjusted p-values | Significant genes (adjusted p-value < 0.05) |
 |---|---:|---:|---:|---:|
@@ -156,8 +157,8 @@ These findings are hypothesis-generating. They do not establish that the treatme
 
 Phase 8 annotated eight genes from the significant differential-expression results: four from C1 and four from C2. The project author chose these genes judgementally, as illustrative examples for biological interpretation. No formal selection criteria were recorded, so they should not be read as the "top" or most important genes. MATR3 has two Ensembl gene IDs, which are kept as separate records, giving nine records. Phase 8 had three parts:
 
-- **Gene annotation:** official Ensembl release 97 records, the same release as the gene models used in Phases 5–7. The archive website for that release has been retired, so the records were extracted from the release 97 database files, which were checked against Ensembl's published checksums. See the [provenance report](../../results/PHASE8_ANNOTATION_PROVENANCE.md).
-- **Functional annotation:** UniProtKB release 2026_04 (human only, reviewed records preferred). A protein record was used only when an explicit cross-reference existed and its sequence was identical to an Ensembl 97 protein of that gene. See the [provenance report](../../results/PHASE8_FUNCTIONAL_ANNOTATION_PROVENANCE.md).
+- **Gene annotation:** official Ensembl release 97 [6] records, the same release as the gene models used in Phases 5–7. The archive website for that release has been retired, so the records were extracted from the release 97 database files, which were checked against Ensembl's published checksums. See the [provenance report](../../results/PHASE8_ANNOTATION_PROVENANCE.md).
+- **Functional annotation:** UniProtKB release 2026_04 [21] (human only, reviewed records preferred). A protein record was used only when an explicit cross-reference existed and its sequence was identical to an Ensembl 97 protein of that gene. See the [provenance report](../../results/PHASE8_FUNCTIONAL_ANNOTATION_PROVENANCE.md).
 - **Biological interpretation:** what is known, what the data show, what they may suggest, and what cannot be concluded, each kept separate. Every record has three rule-based confidence ratings. See the [interpretation report](../../results/PHASE8_BIOLOGICAL_INTERPRETATION.md).
 
 | Comparison | Gene (Ensembl ID) | Annotation | log2FC | Adjusted p | Expression signal | Effect-size precision | Interpretation confidence |
@@ -264,7 +265,7 @@ Most numerical claims in this README are checked against machine-readable output
 Steps 1 and 2 regenerate only selected presentation figures and summary tables in this folder. They do not reproduce the Phase 1–8 analysis, which is run by the phase scripts listed above. They read the inputs listed in Section 9 (the raw GEO matrix, the curated metadata and saved Phase 5–8 result tables) without changing them. Step 3 only runs checks.
 
 **Environment used.** The outputs in this repository were produced with:
-- Python 3.15.2, with pandas 3.1.1, numpy 2.5.5, matplotlib 3.11.2 and scikit-learn 1.9.1;
+- Python 3.15.2, with pandas 3.1.1 [16], numpy 2.5.5 [28], matplotlib 3.11.2 [17] and scikit-learn 1.9.1 [18];
 - Git 2.56.1;
 - Windows, with the Segoe UI font.
 
@@ -394,7 +395,53 @@ The original versions are kept unchanged, for reference and for full detail.
 | S5 | [C1 GSEA, full lollipop plot](figures/27_C1_GSEA.png) | Up to six significant sets per database and direction, with normalised enrichment scores. |
 | S6 | [C2 GSEA, full lollipop plot](figures/30_C2_GSEA.png) | As S5, for C2. |
 
-## 11. Conclusion
+## 11. References
+
+1. Edgar R, Domrachev M, Lash AE (2002). Gene Expression Omnibus: NCBI gene expression and hybridization array data repository. *Nucleic Acids Research* 30(1):207–210. https://doi.org/10.1093/nar/30.1.207
+2. Barrett T, Wilhite SE, Ledoux P, et al. (2013). NCBI GEO: archive for functional genomics data sets—update. *Nucleic Acids Research* 41(D1):D991–D995. https://doi.org/10.1093/nar/gks1193
+3. Liu J, Chen S, Huang G, et al. (2024). Trisomy 21-driven metabolite alterations are linked to cellular injuries in Down syndrome. *Cellular and Molecular Life Sciences* 81(1):112. https://doi.org/10.1007/s00018-024-05127-0
+4. Kim D, Paggi JM, Park C, et al. (2019). Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype. *Nature Biotechnology* 37(8):907–915. https://doi.org/10.1038/s41587-019-0201-4
+5. Pertea M, Pertea GM, Antonescu CM, et al. (2015). StringTie enables improved reconstruction of a transcriptome from RNA-seq reads. *Nature Biotechnology* 33(3):290–295. https://doi.org/10.1038/nbt.3122
+6. Cunningham F, Achuthan P, Akanni W, et al. (2019). Ensembl 2019. *Nucleic Acids Research* 47(D1):D745–D751. https://doi.org/10.1093/nar/gky1113
+7. Love MI, Huber W, Anders S (2014). Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. *Genome Biology* 15(12):550. https://doi.org/10.1186/s13059-014-0550-8
+8. Leinonen R, Sugawara H, Shumway M; International Nucleotide Sequence Database Collaboration (2011). The Sequence Read Archive. *Nucleic Acids Research* 39(Database issue):D19–D21. https://doi.org/10.1093/nar/gkq1019
+9. R Core Team (2025). *R: A Language and Environment for Statistical Computing.* R Foundation for Statistical Computing, Vienna, Austria. https://www.R-project.org/
+10. Zhu A, Ibrahim JG, Love MI (2019). Heavy-tailed prior distributions for sequence count data: removing the noise and preserving large differences. *Bioinformatics* 35(12):2084–2092. https://doi.org/10.1093/bioinformatics/bty895
+11. Yu G, Wang LG, Han Y, He QY (2012). clusterProfiler: an R package for comparing biological themes among gene clusters. *OMICS: A Journal of Integrative Biology* 16(5):284–287. https://doi.org/10.1089/omi.2011.0118
+12. Wu T, Hu E, Xu S, et al. (2021). clusterProfiler 4.0: a universal enrichment tool for interpreting omics data. *The Innovation* 2(3):100141. https://doi.org/10.1016/j.xinn.2021.100141
+13. Yu G, He QY (2016). ReactomePA: an R/Bioconductor package for reactome pathway analysis and visualization. *Molecular BioSystems* 12(2):477–479. https://doi.org/10.1039/C5MB00663E
+14. Korotkevich G, Sukhov V, Budin N, et al. (2016). Fast gene set enrichment analysis. *bioRxiv* 060012 (preprint). https://doi.org/10.1101/060012
+15. Subramanian A, Tamayo P, Mootha VK, et al. (2005). Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. *Proceedings of the National Academy of Sciences USA* 102(43):15545–15550. https://doi.org/10.1073/pnas.0506580102
+16. McKinney W (2010). Data structures for statistical computing in Python. *Proceedings of the 9th Python in Science Conference*, 56–61. https://doi.org/10.25080/Majora-92bf1922-00a
+17. Hunter JD (2007). Matplotlib: a 2D graphics environment. *Computing in Science & Engineering* 9(3):90–95. https://doi.org/10.1109/MCSE.2007.55
+18. Pedregosa F, Varoquaux G, Gramfort A, et al. (2011). Scikit-learn: machine learning in Python. *Journal of Machine Learning Research* 12:2825–2830. https://jmlr.org/papers/v12/pedregosa11a.html
+19. Huber W, Carey VJ, Gentleman R, et al. (2015). Orchestrating high-throughput genomic analysis with Bioconductor. *Nature Methods* 12(2):115–121. https://doi.org/10.1038/nmeth.3252
+20. Rainer J, Gatto L, Weichenberger CX (2019). ensembldb: an R package to create and use Ensembl-based annotation resources. *Bioinformatics* 35(17):3151–3153. https://doi.org/10.1093/bioinformatics/btz031
+21. UniProt Consortium (2025). UniProt: the Universal Protein Knowledgebase in 2025. *Nucleic Acids Research* 53(D1):D609–D617. https://doi.org/10.1093/nar/gkae1010
+22. Ashburner M, Ball CA, Blake JA, et al. (2000). Gene Ontology: tool for the unification of biology. *Nature Genetics* 25(1):25–29. https://doi.org/10.1038/75556
+23. Gene Ontology Consortium, Aleksander SA, Balhoff J, et al. (2023). The Gene Ontology knowledgebase in 2023. *Genetics* 224(1):iyad031. https://doi.org/10.1093/genetics/iyad031
+24. Kanehisa M, Goto S (2000). KEGG: Kyoto Encyclopedia of Genes and Genomes. *Nucleic Acids Research* 28(1):27–30. https://doi.org/10.1093/nar/28.1.27
+25. Kanehisa M, Furumichi M, Sato Y, et al. (2025). KEGG: biological systems database as a model of the real world. *Nucleic Acids Research* 53(D1):D672–D677. https://doi.org/10.1093/nar/gkae909
+26. Milacic M, Beavers D, Conley P, et al. (2024). The Reactome Pathway Knowledgebase 2024. *Nucleic Acids Research* 52(D1):D672–D678. https://doi.org/10.1093/nar/gkad1025
+27. Benjamini Y, Hochberg Y (1995). Controlling the false discovery rate: a practical and powerful approach to multiple testing. *Journal of the Royal Statistical Society: Series B (Methodological)* 57(1):289–300. https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
+28. Harris CR, Millman KJ, van der Walt SJ, et al. (2020). Array programming with NumPy. *Nature* 585(7825):357–362. https://doi.org/10.1038/s41586-020-2649-2
+
+### Data sources and online resources (links checked 3 December 2026)
+
+- NCBI GEO: [GSE213410](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213410), supplementary file `GSE213410_transcripts.readcount.txt.gz`; original study [PubMed 38433139](https://pubmed.ncbi.nlm.nih.gov/38433139/)
+- NCBI BioProject and SRA: [PRJNA880672](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA880672); run metadata saved in [sra_runinfo_PRJNA880672.csv](../../data/metadata/sra_runinfo_PRJNA880672.csv)
+- Ensembl release 97 (GRCh38.p12): https://ftp.ensembl.org/pub/release-97/ — GTF for Phases 5–6; core database and protein FASTA for Phase 8 (retrieved 26 November 2026); Ensembl 97 EnsDb (AnnotationHub AH73881) for Phase 7 ID mapping
+- UniProtKB release 2026_04: https://www.uniprot.org/ — accessed through the UniProt REST API (https://www.uniprot.org/help/api) on 26 November 2026
+- Gene Ontology: https://geneontology.org/ — through org.Hs.eg.db 3.22.0 and GO.db 3.22.0 (GO source date 22 July 2025)
+- KEGG: https://www.kegg.jp/kegg/ — queried live through the KEGG REST service on 24 November 2026
+- Reactome: https://reactome.org/ — through reactome.db 1.95.0
+- Read alignment and quantification by the data submitters (not run in this project): HISAT2 https://daehwankimlab.github.io/hisat2/ ; StringTie https://github.com/gpertea/stringtie
+- R 4.5.1 and Bioconductor 3.22 packages: [DESeq2](https://bioconductor.org/packages/DESeq2/) 1.50.2, [apeglm](https://bioconductor.org/packages/apeglm/) 1.32.0, [clusterProfiler](https://bioconductor.org/packages/clusterProfiler/) 4.18.4, [ReactomePA](https://bioconductor.org/packages/ReactomePA/) 1.54.0, [fgsea](https://bioconductor.org/packages/fgsea/) 1.36.2, [enrichplot](https://bioconductor.org/packages/enrichplot/) 1.30.5, [EnhancedVolcano](https://bioconductor.org/packages/EnhancedVolcano/) 1.28.2, [ensembldb](https://bioconductor.org/packages/ensembldb/) 2.34.0, [AnnotationHub](https://bioconductor.org/packages/AnnotationHub/) 3.99.6, [org.Hs.eg.db](https://bioconductor.org/packages/org.Hs.eg.db/) 3.22.0, [GO.db](https://bioconductor.org/packages/GO.db/) 3.22.0, [reactome.db](https://bioconductor.org/packages/reactome.db/) 1.95.0, [KEGGREST](https://bioconductor.org/packages/KEGGREST/) 1.50.0
+- CRAN packages used for Phase 6 figures: [ggplot2](https://CRAN.R-project.org/package=ggplot2) 4.0.4, [pheatmap](https://CRAN.R-project.org/package=pheatmap) 1.0.13
+
+Versions are taken from [phase6_environment.csv](../../results/tables/phase6_environment.csv), [phase7_database_versions.csv](../../results/tables/phase7_database_versions.csv) and [PHASE7_REPORT.md](../../results/PHASE7_REPORT.md).
+
+## 12. Conclusion
 
 This project provided practical experience in the analysis of RNA-sequencing data, from the supplied transcript count estimates through quality control, differential expression and functional enrichment to the annotation and cautious interpretation of selected genes.
 
