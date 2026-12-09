@@ -7,6 +7,8 @@
 
 ![Python](https://img.shields.io/badge/Python-3.15-blue) ![Biopython](https://img.shields.io/badge/Biopython-1.88-green) ![Code licence: MIT](https://img.shields.io/badge/code%20licence-MIT-lightgrey)
 
+**Contents:** [Overview](#1-research-overview) · [Research question](#2-research-question-and-objectives) · [Background](#3-biological-background-and-rationale) · [Dataset](#4-dataset-and-sequence-accessions) · [Sequence curation](#5-species-selection-and-sequence-curation) · [Zebrafish gene selection](#zebrafish-gene-selection-cycsa-vs-cycsb) · [Workflow](#6-computational-workflow) · [Tools](#7-tools-and-software-versions) · [Alignment](#8-multiple-sequence-alignment) · [Conservation](#9-conservation-analysis) · [Pairwise identity](#10-pairwise-sequence-identity) · [Phylogenetic analysis](#11-phylogenetic-analysis) · [Bootstrap](#12-bootstrap-analysis) · [Key findings](#13-key-findings) · [Interpretation](#14-scientific-interpretation) · [Limitations](#15-limitations-and-caveats) · [Correction history](#correction-and-audit-history) · [Reproducibility](#16-reproducibility) · [Project structure](#17-project-structure) · [Licences](#18-licences-and-data-use) · [References](#19-references) · [How to cite](#how-to-cite-this-project)
+
 ---
 
 ## 1. Research overview
