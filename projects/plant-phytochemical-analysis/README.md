@@ -64,7 +64,7 @@ Full records, with 21 fields per compound, are in
 
 | ID | Species | Plant part | Compound | Extract | Identification | Evidence grade | Source |
 |---|---|---|---|---|---|---|---|
-| HA01 | *H. annuus* | Florets | 1,5-di-O-caffeoylquinic acid | Not reported in abstract | RP-HPLC-DAD/ESI-TOF-MS | B | Liang et al. 2013 |
+| HA01 | *H. annuus* | Florets | 1,5-di-O-caffeoylquinic acid | Not reported in abstract or Supporting Information | RP-HPLC-DAD/ESI-TOF-MS | B | Liang et al. 2013 |
 | HA02 | *H. annuus* | Flower heads | Annuolide A-15-O-β-D-glucopyranoside | Water | Isolation; spectroscopic structure elucidation | A | Bai et al. 2023 |
 | IC01 | *I. coccinea* | Flowers | Myricetin | Methanol | HPLC (254 nm) | D | Sumathy et al. 2011 |
 | IC02 | *I. coccinea* | Flowers | Quercetin | Methanol | HPLC (254 nm) | D | Sumathy et al. 2011 |
@@ -97,9 +97,12 @@ was established in the curated source. It does not grade biological activity.
   spectroscopic evidence. All seven *Ixora* candidates come from one chromatographic
   fingerprinting study without MS or NMR confirmation, and six of them depend on HPLC
   retention time alone. Comparisons between the species must take this into account.
-- **Abstract-only review for sunflower.** The full texts of Liang et al. (2013) and Bai
-  et al. (2023) were not reviewed. Fields marked "not reported in abstract" have not been
-  checked and may be reported in the full articles.
+- **Partial source review for sunflower.** The abstracts of Liang et al. (2013) and
+  Bai et al. (2023) were reviewed. The Supporting Information for Liang et al. was
+  reviewed in part; it contains figures only and is not the full article. Neither full
+  article was reviewed, because both are closed access. Fields marked "not reported in
+  abstract" (or "...or Supporting Information") have not been checked against the full
+  articles and may be reported there.
 - **Single sources.** Each compound is currently supported by one source. HA02 was first
   described in 2023 and has not been independently confirmed.
 - **Different extracts.** The candidates come from water (HA02), methanol (IC01–IC07) and
