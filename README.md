@@ -56,6 +56,18 @@ Areas covered included:
 
 ## Featured Computational Research
 
+### Selected Research Outputs
+
+**RNA-seq Differential Expression — GSE213410 (C2 comparison)**
+
+![C2 differential expression volcano plot](projects/rnaseq-gse213410-case-study/figures/14b_C2_volcano_phase8_targets.png)
+
+**Comparative Cytochrome c Sequence Analysis — Neighbor-Joining Tree**
+
+![Cytochrome c Neighbor-Joining phylogenetic tree](projects/comparative-protein-sequence-analysis/results/figures/cytochrome_c_nj_tree_revised.png)
+
+---
+
 ### 1. RNA-seq Analysis of GSE213410: 5-OXO-ETE and Calcitriol
 
 **Project type:** Independent educational computational reanalysis of public RNA-seq data from GEO dataset GSE213410.  
